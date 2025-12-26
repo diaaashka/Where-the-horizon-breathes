@@ -46,12 +46,10 @@ body {
     grid-template-columns: 1fr 2fr;
 }
 
-/* МАГИЯ ВЫРАВНИВАНИЯ */
 .flex-container {
     display: flex;
     width: 100%;
     align-items: stretch;
-    /* Растягивает оба блока до одной высоты */
 }
 
 .circles-grid {
@@ -68,17 +66,13 @@ body {
 
 .pink-box img {
     height: 100% !important;
-    /* Принудительно на всю высоту кругов */
     object-fit: cover;
-    /* Чтобы не распидорасило картинку */
 }
 
-/* ФИНАЛЬНЫЙ БЛОК */
 .footer-block {
     width: 100%;
     display: block;
     margin-top: -1px;
-    /* Убирает микро-щель */
 }
 
 @media (max-width: 768px) {
