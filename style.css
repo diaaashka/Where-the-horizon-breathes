@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ff6668;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 1728px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.hover-box {
+    position: relative;
+    line-height: 0;
+    overflow: hidden;
+}
+
+.hover-box img {
+    width: 100%;
+    display: block;
+}
+
+.hover-box img.hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.hover-box:hover img.hover {
+    opacity: 1;
+}
+
+.grid-middle {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+/* МАГИЯ ВЫРАВНИВАНИЯ */
+.flex-container {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    /* Растягивает оба блока до одной высоты */
+}
+
+.circles-grid {
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.pink-box {
+    width: 50%;
+    position: relative;
+}
+
+.pink-box img {
+    height: 100% !important;
+    /* Принудительно на всю высоту кругов */
+    object-fit: cover;
+    /* Чтобы не распидорасило картинку */
+}
+
+/* ФИНАЛЬНЫЙ БЛОК */
+.footer-block {
+    width: 100%;
+    display: block;
+    margin-top: -1px;
+    /* Убирает микро-щель */
+}
+
+@media (max-width: 768px) {
+
+    .grid-middle,
+    .flex-container {
+        flex-direction: column;
+        display: block;
+    }
+
+    .circles-grid,
+    .pink-box {
+        width: 100%;
+    }
+
+    .pink-box img {
+        height: auto !important;
+    }
+}

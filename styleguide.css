@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "Grandis Extended-Black";
+    src: url("fonts/GrandisExtended-Black.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Gogol-Regular";
+    src: url("fonts/Gogol-Regular.woff2") format("woff2");
+}
